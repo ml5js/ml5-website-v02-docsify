@@ -17,7 +17,7 @@ It offers flexibility for:
 
 ## Quick Start
 
-Run and explore a pre-built example! [This bodyPose example](https://editor.p5js.org/ml5/sketches/hMN9GdrO3) uses the MoveNet model to detect body poses in real-time from the webcam video.
+Run and explore a pre-built example! [This bodyPose example](https://editor.p5js.org/ml5/sketches/YBuqxIH1S) uses the MoveNet model to detect body poses in real-time from the webcam video.
 
 </br>
 
@@ -27,7 +27,7 @@ Run and explore a pre-built example! [This bodyPose example](https://editor.p5js
 
 ### p5 sketches
 
-- [BodyPose MoveNet Keypoints](https://editor.p5js.org/ml5/sketches/hMN9GdrO3): Draw the keypoints of the detected body using MoveNet model.
+- [BodyPose MoveNet Keypoints](https://editor.p5js.org/ml5/sketches/YBuqxIH1S): Draw the keypoints of the detected body using MoveNet model.
 - [BodyPose BlazePose keypoints](https://editor.p5js.org/ml5/sketches/OukJYAJAb): Draw the keypoints of the detected body using BlazePose model.
 - [BodyPose Skeletal Connections](https://editor.p5js.org/ml5/sketches/YBuqxIH1S): Draw the skeletons on poses for the MoveNet model.
 
@@ -37,7 +37,7 @@ Run and explore a pre-built example! [This bodyPose example](https://editor.p5js
 
 ## Step-by-Step Guide
 
-Now, let's together build the [BodyPose Keypoints example](https://editor.p5js.org/ml5/sketches/hMN9GdrO3) from scratch, and in the process, learn how to use the BodyPose model.
+Now, let's together build the [BodyPose Keypoints example](https://editor.p5js.org/ml5/sketches/YBuqxIH1S) from scratch, and in the process, learn how to use the BodyPose model.
 
 ### Create a new project
 
@@ -347,7 +347,7 @@ function gotPoses(results) {
 
 ### Run your sketch
 
-Voila! 🎉 You have successfully built the BodyPose sketch to detect and draw body keypoints in real-time from the webcam video. Press the ▶️ `run` button to see the code in action. You can also find the [complete code](https://editor.p5js.org/ml5/sketches/hMN9GdrO3) in the p5.js web editor.
+Voila! 🎉 You have successfully built the BodyPose sketch to detect and draw body keypoints in real-time from the webcam video. Press the ▶️ `run` button to see the code in action. You can also find the [complete code](https://editor.p5js.org/ml5/sketches/YBuqxIH1S) in the p5.js web editor.
 
 ?> If you have any questions or spot something unclear in this step-by-step code guide, we'd love to hear from you! Please feel free to share your feedback by opening an issue on [the ml5.js GitHub](https://github.com/ml5js/ml5-website-v02-docsify/issues)!
 
