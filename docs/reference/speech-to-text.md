@@ -16,7 +16,7 @@ It provides following functionalities:
 
 ## Quick Start
 
-Run and explore a pre-built example! This [SpeechToText example](https://editor.p5js.org/ml5/sketches/ruoyal-RC) demonstrates how to use the SpeechToText `Whisper` model to transcribe speech from microphone input.
+Run and explore a pre-built example! This [SpeechToText example](https://editor.p5js.org/ml5/sketches/meBt8rt_c) demonstrates how to use the SpeechToText `Whisper` model to transcribe speech from microphone input.
 
 </br>
 
@@ -24,7 +24,7 @@ Run and explore a pre-built example! This [SpeechToText example](https://editor.
 
 
 ## Step-by-Step Guide
-Now, let's together build the [SpeechToText example](https://editor.p5js.org/ml5/sketches/ruoyal-RC) from scratch, and in the process, learn how to use the SpeechToText models.
+Now, let's together build the [SpeechToText example](https://editor.p5js.org/ml5/sketches/meBt8rt_c) from scratch, and in the process, learn how to use the SpeechToText models.
 
 ### Create a new project
 
@@ -138,7 +138,7 @@ function draw() {
 ```
 
 ### Run your sketch
-You have successfully built the SpeechToText example! Press the <img class="inline-img" src="assets/facemesh-arrow-forward.png" alt="run button icon" aria-hidden="true"> `run` button to see the code in action. You can also find the [complete code](https://editor.p5js.org/ml5/sketches/ruoyal-RC) in the p5.js web editor.
+You have successfully built the SpeechToText example! Press the <img class="inline-img" src="assets/facemesh-arrow-forward.png" alt="run button icon" aria-hidden="true"> `run` button to see the code in action. You can also find the [complete code](https://editor.p5js.org/ml5/sketches/meBt8rt_c) in the p5.js web editor.
 
 ?> If you have any questions or spot something unclear in this step-by-step code guide, we'd love to hear from you! Join us on [Discord](https://discord.com/invite/3CVauZMSt7) and let us know how we can make it better.
 
