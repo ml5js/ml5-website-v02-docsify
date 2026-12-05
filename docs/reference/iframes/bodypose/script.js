@@ -11,13 +11,10 @@ let bodyPose;
 let poses = [];
 let connections;
 
-function preload() {
-  // Load the bodyPose model
-  bodyPose = ml5.bodyPose();
-}
-
-function setup() {
+async function setup() {
 	createCanvas(640, 480);
+
+	bodyPose = await ml5.bodyPose();
 
 	// Create the video and hide it
 	video = createCapture(VIDEO);
@@ -26,8 +23,8 @@ function setup() {
 
 	// Start detecting poses in the webcam video
 	bodyPose.detectStart(video, gotPoses);
-	// Get the skeleton connection information
-	connections = bodyPose.getSkeleton();
+	// Get the skeletal connection information
+	connections = bodyPose.getConnections();
 }
 
 function draw() {
@@ -68,6 +65,6 @@ function draw() {
 
 // Callback function for when bodyPose outputs data
 function gotPoses(results) {
-  // Save the output to the poses variable
-  poses = results;
+	// Save the output to the poses variable
+	poses = results;
 }

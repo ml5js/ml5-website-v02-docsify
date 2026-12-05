@@ -60,7 +60,7 @@ Use the sidebar to learn more about each model, or explore the examples below.
       <p class="ex-card-name">MoveNet Skeleton</p>
       <p class="ex-card-desc">Draw skeletal connections between MoveNet body landmarks.</p>
     </a>
-    <a class="ex-card" data-name="skeleton" href="https://editor.p5js.org/ml5/sketches/hMN9GdrO3" target="_blank" rel="noopener noreferrer">
+    <a class="ex-card" data-name="skeleton" href="https://editor.p5js.org/ml5/sketches/YBuqxIH1S" target="_blank" rel="noopener noreferrer">
       <p class="ex-card-name">Skeleton</p>
       <p class="ex-card-desc">Visualize the full body skeleton from detected pose keypoints.</p>
     </a>
