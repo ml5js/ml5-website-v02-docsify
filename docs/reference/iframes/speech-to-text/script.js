@@ -10,7 +10,7 @@ let speechToTextModel;
 let transcriptionText = "Transcription: ";
 
 async function setup() {
-  createCanvas(400, 400);
+  createCanvas(800, 480);
 
   // Load the Whisper model (defaults to whisper-base)
   speechToTextModel = await ml5.speechToText("Whisper", {
