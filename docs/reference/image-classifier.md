@@ -215,7 +215,7 @@ const classifier = ml5.imageClassifier(modelNameOrUrl, ?options, ?callback);
 
   - The options for the `ViTBase` and `SwinFood101` models are
 
-    ```
+    ```javascript
     {
       topk: 3,
       device: "webgpu",
